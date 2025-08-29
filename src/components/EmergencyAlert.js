@@ -12,7 +12,7 @@ import toast from 'react-hot-toast';
 const EmergencyButton = styled.button`
   position: fixed;
   bottom: 2rem;
-  right: 2rem;
+  left: 2rem;
   width: 4rem;
   height: 4rem;
   border-radius: 50%;

@@ -31,7 +31,7 @@ const limiter = rateLimit({
 // app.use('/api/', limiter);
 
 // MongoDB connection
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/ambulance-app', {
+mongoose.connect('mongodb+srv://srithivyanesan2002_db_user:OtgkL4CtEj57XJjk@alertx.bravjrh.mongodb.net', {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 })
